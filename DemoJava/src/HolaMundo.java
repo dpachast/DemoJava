@@ -1,5 +1,5 @@
 public class HolaMundo {
-    // Main es el punto de entrada de la aplicación
+    // Main es el punto de entrada de la aplicación - CONFLICTO AQUI!!
     public static void main(String[] args){
         // For
         // Escribir un for que cuente de 0 a 4
